@@ -27,7 +27,16 @@ function Landing() {
   return (
     <div className="flex min-h-screen flex-col">
       <header className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-6">
-        <span className="font-display text-2xl">ClosetIQ</span>
+        
+        <div className="flex items-center gap-2">
+          <img
+            src="/styloai-logo.png"
+            alt="ClosetIQ Logo"
+            className="h-10 w-10 object-contain"
+          />
+          <span className="font-display text-2xl">ClosetIQ</span>
+        </div>
+
         <Button asChild variant={session ? "default" : "outline"}>
           <Link to={session ? "/dashboard" : "/login"}>{session ? "Open dashboard" : "Sign in"}</Link>
         </Button>
