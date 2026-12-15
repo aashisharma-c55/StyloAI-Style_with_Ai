@@ -48,6 +48,7 @@ The main objective of ClosetIQ is to bridge the gap between physical wardrobe ma
 - Mobile application integration.
 - Enhanced wardrobe environment monitoring.
 - Improved automation and real-time synchronization.
+- AI-Based Moth Detection – Automatically detect and identify moths from uploaded images using AI.
 
 ## 🌐 Project Link
 
@@ -57,4 +58,4 @@ The main objective of ClosetIQ is to bridge the gap between physical wardrobe ma
 
 **Built with curiosity, creativity, and innovation.**
 
-*ClosetIQ – Making Your Wardrobe Smarter!* 👗
+*ClosetIQ – Making Your Wardrobe Smarter* 👗
