@@ -41,7 +41,7 @@ The platform aims to simplify clothing management through digital inventory, AI-
 
 The main objective of ClosetIQ is to bridge the gap between physical wardrobe management and digital technology by creating an intelligent, connected, and user-friendly wardrobe experience.
 
-## 🚀 Future Enhancements
+## 🚀 Future Enhancements 
 
 - Automatic clothing detection and categorization.
 - Advanced AI-based personalized styling.
