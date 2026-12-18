@@ -3,7 +3,6 @@ import { useEffect, useState } from "react";
 import { toast } from "sonner";
 import { z } from "zod";
 import { supabase } from "@/integrations/supabase/client";
-import { lovable } from "@/integrations/lovable/index";
 import { useAuth } from "@/lib/auth";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -46,9 +45,17 @@ function Login() {
   }
 
   async function oauth(provider: "google") {
-    const r = await lovable.auth.signInWithOAuth(provider, { redirect_uri: window.location.origin + "/login" });
-    if (r.error) toast.error(r.error.message ?? "Sign-in failed");
+  const { error } = await supabase.auth.signInWithOAuth({
+    provider,
+    options: {
+      redirectTo: `${window.location.origin}/login`,
+    },
+  });
+
+  if (error) {
+    toast.error(error.message || "Google sign-in failed");
   }
+}
 
   return (
     <div className="flex min-h-screen flex-col">
